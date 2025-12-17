@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Trash Classifier | Machine Learning</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- HERO / LANDING -->
+<section class="hero">
+    <div class="hero-content fade-in">
+        <h1>Trash Classifier</h1>
+        <p>
+            Sistem klasifikasi sampah berbasis <em>Machine Learning</em>
+            untuk mendukung edukasi dan pengelolaan lingkungan berkelanjutan.
+        </p>
+        <a href="#about" class="btn primary">Pelajari Sistem</a>
+    </div>
+</section>
+
+<!-- TENTANG -->
+<section id="about" class="section fade-in">
+    <h2>Tentang Sistem</h2>
+    <p>
+        Aplikasi ini dirancang untuk mengidentifikasi jenis sampah
+        berdasarkan citra digital menggunakan model
+        <strong>Convolutional Neural Network (CNN)</strong>.
+        Sistem ini berperan sebagai alat bantu edukasi dan pendukung
+        pengambilan keputusan dalam pemilahan sampah.
+    </p>
+</section>
+
+<!-- CARA KERJA -->
+<section class="section alt fade-in">
+    <h2>Cara Kerja Sistem</h2>
+    <div class="steps">
+        <div class="step">Unggah gambar sampah</div>
+        <div class="step">Model menganalisis fitur visual</div>
+        <div class="step">Hasil klasifikasi ditampilkan</div>
+    </div>
+</section>
+
+<!-- KEUNGGULAN -->
+<section class="section fade-in">
+    <h2>Keunggulan</h2>
+    <ul class="features">
+        <li>Berbasis Machine Learning</li>
+        <li>Antarmuka interaktif dan responsif</li>
+        <li>Proses prediksi cepat</li>
+        <li>Mendukung edukasi lingkungan</li>
+    </ul>
+</section>
+
+<!-- CTA -->
+<section class="cta fade-in">
+    <h2>Mulai Klasifikasi Sampah</h2>
+    <p>Scroll ke bawah untuk mencoba sistem</p>
+    <a href="#classifier" class="btn secondary">Mulai Sekarang</a>
+</section>
+
+<!-- KLASIFIKASI -->
+<section id="classifier" class="classifier fade-in">
+    <h2>Klasifikasi Sampah</h2>
+
+    <div class="card">
+        <input type="file" id="fileInput" accept="image/*"/>
+        <div class="buttons">
+            <button id="predictBtn" class="btn primary">Prediksi</button>
+            <button id="clearBtn" class="btn outline">Reset</button>
+        </div>
+
+        <div id="preview" class="preview"></div>
+        <div id="loading" class="loading hidden">Memproses...</div>
+        <div id="result" class="result"></div>
+    </div>
+</section>
+
+<footer>
+    <p>Trash Classifier | Proyek Machine Learning</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
